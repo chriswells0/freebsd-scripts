@@ -1,3 +1,5 @@
+
+
 # freebsd-scripts
 
 A collection of shell scripts to perform common actions (mostly related to system administration) on FreeBSD.
@@ -10,7 +12,7 @@ Feedback and contributions are welcome!
 
 ---
 
-[backup/configs](backup/configs) backs up common config files that may have been modified on the system. Includes /etc and /usr/local/etc from the host as well as from inside all jails.
+[backup/configs](backup/configs) backs up common config files that may have been modified on the system. Includes /etc and /usr/local/etc from the host as well as from inside all jails. You can customize which additional files and directories are backed up using the [backup/configs-custom](backup/configs-custom) directory.
 
 ---
 
